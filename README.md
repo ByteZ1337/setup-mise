@@ -5,7 +5,7 @@ Installs a hash pinned [mise](https://mise.jdx.dev) release.
 ```yaml
 - uses: ByteZ1337/setup-mise@v1.0.0
   with:
-    version: 2026.11.14
+    version: v2026.11.14
     sha256: fdf945a962cd4a3217f8f6bc8d6bbbbd1c600d0b252cbd05f87652887e020baa
 ```
 
